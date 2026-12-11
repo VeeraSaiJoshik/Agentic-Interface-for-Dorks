@@ -177,6 +177,7 @@ export class nsZenIntegration {
    * @param {number} [options.maxContentLength]
    * @param {number} [options.timeout]
    * @param {string} [options.body] - A request body, which makes it a POST.
+   * @param {Record<string, string>} [options.headers] - Request headers.
    * @returns {Promise<{status: number|null, text: string, finalUrl: string}>}
    */
   fetch(
