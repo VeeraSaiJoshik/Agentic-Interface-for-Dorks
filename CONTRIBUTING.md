@@ -4,7 +4,7 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/.
    -->
 
-# Contributing to Zen
+# Contributing to this project
 
 Thanks for wanting to help. This page covers how work gets filed, built and
 reviewed here. Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before
@@ -12,12 +12,10 @@ contributing.
 
 ## Reporting something
 
-- **A bug** goes in [Issues](https://github.com/zen-browser/desktop/issues/new/choose).
-  The form asks which component it affects, that answer puts the issue in the
+- **A bug or feature request** goes in [Issues](https://github.com/zen-browser/desktop/issues/new/choose).
+  The form asks for information, that answer puts the ticket in the
   matching milestone automatically, which is how the project tracks work per
   area. Pick `Other` if nothing fits.
-- **An idea or feature request** goes in
-  [Discussions](https://github.com/zen-browser/desktop/discussions), not Issues.
 
 Either one can be the thing a pull request references.
 
