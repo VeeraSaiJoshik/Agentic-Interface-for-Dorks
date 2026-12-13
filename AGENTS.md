@@ -2,7 +2,7 @@
 
 Read docs/BRIEF.md before starting work. Anything outside "What done looks like", or listed under "Not building", needs my OK first.
 
-Use the [first milestone](docs/coursework-specialist.md) to choose one task and its acceptance check. Keep the upstream workflow in [CONTRIBUTING.md](CONTRIBUTING.md) handy for browser changes.
+For current implementation work, use the [first milestone](docs/feature-list.md#first-milestone-talk-to-the-built-in-agent) to choose one task and its acceptance check. Keep the upstream workflow in [CONTRIBUTING.md](CONTRIBUTING.md) handy for browser changes.
 
 ## Source and verification
 

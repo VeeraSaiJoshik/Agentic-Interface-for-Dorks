@@ -4,7 +4,11 @@
    - file, You can obtain one at http://mozilla.org/MPL/2.0/.
    -->
 
-# Contributing to this project
+# Contributing to AID
+
+Choose work from the [current milestone](docs/feature-list.md#first-milestone-talk-to-the-built-in-agent) and follow the [fork instructions](AGENTS.md). The guide below describes upstream Zen development, including its build process and issue tracker.
+
+## Upstream Zen contribution guide
 
 Thanks for wanting to help. This page covers how work gets filed, built and
 reviewed here. Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before
