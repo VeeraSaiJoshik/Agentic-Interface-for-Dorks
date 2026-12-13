@@ -1,5 +1,7 @@
 # Zen Live Folders - Specification
 
+This is an upstream Zen design reference. Its provider ideas belong to the Zen specification. AID work follows the [feature list](feature-list.md).
+
 ## Overview
 
 Live Folders are dynamic, auto-updating folders in Zen.  

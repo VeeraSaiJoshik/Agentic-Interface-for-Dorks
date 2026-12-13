@@ -3,7 +3,15 @@
    - License, v. 2.0. If a copy of the MPL was not distributed with this
    - file, You can obtain one at http://mozilla.org/MPL/2.0/.
    -->
-<!-- TODO: Get a job -->
+# Agentic Interface for Dorks
+
+AID is a desktop browser forked from Zen. The first milestone is a conversation in the browser using the user's existing ChatGPT or Claude subscription. One provider is enough. The acceptance check covers a reply and a follow-up using the plan allowance, without a separately billed API or an intermediary agent service. [First milestone](docs/feature-list.md#first-milestone-talk-to-the-built-in-agent)
+
+Once conversation works, the first planned task is to read approved Blackboard tabs and build a visual grade artifact in response to a question. The [product brief](docs/BRIEF.md) defines scope and the [feature list](docs/feature-list.md) gives the acceptance checks.
+
+## Upstream Zen Browser
+
+The downloads, project links, and credits below belong to Zen.
 <img src="./docs/assets/zen-dark.svg" width="100px" align="left">
 
 ### `Zen Browser`

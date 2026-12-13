@@ -88,6 +88,8 @@ if test "$ZEN_RELEASE"; then
   export MOZ_PACKAGE_JSSHELL=1
 
   ac_add_options --disable-crashreporter
+else
+  ac_add_options --disable-updater
 fi
 
 ac_add_options --with-unsigned-addon-scopes=app,system
