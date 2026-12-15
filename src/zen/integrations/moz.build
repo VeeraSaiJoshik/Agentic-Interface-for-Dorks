@@ -4,6 +4,8 @@
 
 EXTRA_JS_MODULES.zen.integrations += [
     "ChatGPTAuthorization.sys.mjs",
+    "ChatGPTConnection.sys.mjs",
+    "ChatGPTPanel.sys.mjs",
     "providers/FigmaIntegration.sys.mjs",
     "providers/GithubPullIntegration.sys.mjs",
     "providers/GmailIntegration.sys.mjs",
