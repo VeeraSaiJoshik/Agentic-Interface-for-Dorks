@@ -5,3 +5,5 @@
 category browser-window-delayed-startup resource:///modules/zen/integrations/ZenIntegrationsUI.sys.mjs ZenIntegrationsUI.create
 
 category browser-quit-application-granted resource:///modules/zen/integrations/ZenIntegrationsManager.sys.mjs ZenIntegrationsManager.uninit
+
+category browser-window-delayed-startup resource:///modules/zen/integrations/ChatGPTPanel.sys.mjs ChatGPTPanel.create

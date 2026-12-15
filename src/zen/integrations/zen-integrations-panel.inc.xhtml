@@ -28,3 +28,16 @@
   <menuitem data-action="feedback" data-l10n-id="zen-integrations-menu-feedback"/>
   <menuitem data-action="disable" data-l10n-id="zen-integrations-menu-disable-events"/>
 </menupopup>
+
+<panel id="aid-agent-panel" type="arrow" orient="vertical" nonnative="">
+  <html:div class="panel-subview-body">
+    <html:h2 data-l10n-id="aid-agent-title"/>
+    <html:p id="aid-agent-status" role="status" data-l10n-id="aid-agent-disconnected"/>
+    <html:button id="aid-agent-connect" data-l10n-id="aid-agent-connect"/>
+    <html:label for="aid-agent-message" data-l10n-id="aid-agent-message"/>
+    <html:textarea id="aid-agent-message" rows="3" disabled="disabled"/>
+    <html:button id="aid-agent-send" disabled="disabled" data-l10n-id="aid-agent-send"/>
+    <html:output id="aid-agent-reply"/>
+    <html:button id="aid-agent-usage" data-l10n-id="aid-agent-usage"/>
+  </html:div>
+</panel>

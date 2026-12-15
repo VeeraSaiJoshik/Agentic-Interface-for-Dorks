@@ -20,6 +20,8 @@ support-files = [
   "head.js",
 ]
 
+["browser_chatgpt_authorization.js"]
+
 ["browser_integrations_calendar_agenda.js"]
 
 ["browser_integrations_figma.js"]

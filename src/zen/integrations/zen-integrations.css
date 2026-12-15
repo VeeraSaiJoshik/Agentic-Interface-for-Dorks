@@ -510,3 +510,17 @@
     transform: translate(-50%, var(--zen-space-2));
   }
 }
+
+#aid-agent-panel .panel-subview-body {
+  display: grid;
+  gap: var(--space-small);
+  padding: var(--space-large);
+  width: var(--zen-integrations-panel-width);
+}
+
+#aid-agent-reply {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 30vh;
+  overflow-y: auto;
+}
